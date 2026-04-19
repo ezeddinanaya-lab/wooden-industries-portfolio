@@ -1,0 +1,57 @@
+.header {
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero {
+    background-image: url('hero-image.jpg');
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.services {
+    background-color: #fff;
+    padding: 40px;
+    text-align: center;
+}
+
+.process-steps {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.testimonials {
+    background-color: #f1f1f1;
+    padding: 40px;
+}
+
+.contact-form {
+    background-color: #fff;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+}
+
+@media (max-width: 600px) {
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e2e2e2;
+    color: #333;
+}
